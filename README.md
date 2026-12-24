@@ -16,4 +16,10 @@
 
 ## 构建
 
-待补充。
+需要 gcc 和 GNU Make。Windows 下使用 MinGW 时，make 命令为 `mingw32-make`。
+
+```powershell
+mingw32-make
+.\tally_book.exe
+mingw32-make clean
+```
