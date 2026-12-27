@@ -4,6 +4,10 @@
 #define CATEGORY_MAX 32
 #define NOTE_MAX 128
 
+#include <stdio.h>
+#include <stdlib.h>
+#include <assert.h>
+
 typedef struct Date
 {
     int year;
@@ -19,20 +23,5 @@ typedef struct Transaction
     char note[NOTE_MAX];
     struct Transaction *next;
 } Transaction;
-
-typedef struct MonthNode
-{
-    int year;
-    int month;
-    Transaction *head;
-    Transaction *tail;
-    struct MonthNode *next;
-}MonthNode;
-
-typedef struct Ledger
-{
-    MonthNode *head;
-    MonthNode *tail;
-}Ledger;
 
 #endif
