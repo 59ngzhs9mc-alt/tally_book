@@ -15,13 +15,5 @@ typedef struct Date
     int day;
 } Date;
 
-typedef struct Transaction
-{
-    Date date;
-    char category[CATEGORY_MAX];
-    long long amount_cents;
-    char note[NOTE_MAX];
-    struct Transaction *next;
-} Transaction;
 
 #endif
